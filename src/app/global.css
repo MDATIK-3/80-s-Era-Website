@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root{
+  --bg-1: #fff8e1;
+}
+
+html,body,#root{height:100%;}
+body{
+  background: radial-gradient(circle at 10% 10%, #fff9f0, #ffe9c6 20%, #ffdfc8 40%);
+}
+
+.retro-shadow{box-shadow: 0 8px 30px rgba(12,10,10,0.08);} 
+
+:focus{outline:3px solid rgba(255,110,110,0.18); outline-offset:2px}
